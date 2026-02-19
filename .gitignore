@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+*.user
+*.suo
+.vs/
+
+## Node
+node_modules/
+.next/
+out/
+
+## Environment
+.env
+appsettings.Development.json
+
+## IDE
+.idea/
+.vscode/
+*.swp
